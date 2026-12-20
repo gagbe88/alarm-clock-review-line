@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Two stars. I bought it to wake me up and it has instead taught me "
-    "to lie to myself in nine minute increments."
+    "Two stars. I bought it to wake me up and it taught me to lie to myself "
+    "in nine minute increments, eleven times a morning."
 )
 
 

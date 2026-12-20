@@ -4,7 +4,7 @@
 [![contest rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/gagbe88/alarm-clock-review-line/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
 [![contest reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/gagbe88/alarm-clock-review-line/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
 
-This repo is my entry for the make.fun contest u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5, where the brief is a one line review of your alarm clock, written the way it would read on the snooze button itself. I drafted thirty reviews, most of them with a star rating up front, then scored them for instant laugh, concrete detail, fresh premise and voice. The winner is short, half awake and quietly devastating, and it names the exact number of minutes the snooze button steals from you. It runs 109 characters.
+This repo is my entry for the make.fun contest u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5, where the brief is a one line review of your alarm clock, written the way it would read on the snooze button itself. I drafted thirty reviews, most of them with a star rating up front, then scored them for instant laugh, concrete detail, fresh premise and voice. The winner is short, half awake and quietly devastating. On a second read I made it count the damage, so the review now names the exact number of minutes the snooze steals and how many times a morning it happens. It runs 121 characters.
 
 main.py writes that single line to entry.txt and prints it.
 
